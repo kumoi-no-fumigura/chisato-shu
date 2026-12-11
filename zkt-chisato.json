@@ -1,0 +1,1817 @@
+{
+ "work": "大江千里集（続国歌大観 底本）",
+ "work_id": "zkt-chisato",
+ "repo": "kumoi-no-fumigura/chisato-shu",
+ "yomi": "おおえのちさとしゅう",
+ "category": "私家集",
+ "kind": "kashu",
+ "era": "平安前期",
+ "author": "大江千里",
+ "description": {
+  "kind": "私家集（続国歌大観 第二冊）",
+  "era": "平安前期",
+  "author": "大江千里",
+  "desc": "大江千里の家集。寛平六年に宇多天皇の命で、漢詩の句を題に和歌を詠んで奉ったもの（句題和歌）。この本文は『続国歌大観』を底本とする。底本の違う本文を「大江千里集（国文学研究資料館蔵写本 底本）」として別に収める。"
+ },
+ "editions": [
+  {
+   "pid": "873676",
+   "title": "続国歌大観 歌集部 第二冊",
+   "editor": "松下大三郎 編",
+   "series": "続国歌大観",
+   "publisher": "",
+   "year": 1911,
+   "pages": "",
+   "url": "https://dl.ndl.go.jp/pid/873676"
+  }
+ ],
+ "status": "下校正済み",
+ "license": {
+  "text": "CC0 1.0"
+ },
+ "translation": {
+  "count": 125
+ },
+ "blocks": [
+  {
+   "id": "zkt-chisato-0001",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "",
+   "author": "",
+   "text": "臣千里謹言去二月參議朝臣傳勅曰古今和歌多少獻上臣奉命以後魂神不安臥重胸痾延以至今儒門餘孽側聽言詩未習艶辭不知所爲今臣幾授古句構成新謌別亦加自詠十首總百二十首悚恐震懼謹以擧進豈求駭目只欲解顏千里誠恐誠惶謹言　寛平六年四月廿五日散位從五位上大江朝臣千里上",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0006",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "春　咽霧山鶯啼尙少",
+   "author": "",
+   "text": "山高み降來る霧にむすればや鳴く鶯の聲まれらなる",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0007",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "鶯聲誘引來花下",
+   "author": "",
+   "text": "鶯のなきつる聲に誘はれて花の本にぞ我は來にける",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0008",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "偸閑何處無不尋春",
+   "author": "",
+   "text": "閑かなる時を尋て孰こにか花の有りかを共に尋ねむ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0009",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "花枝攀處芳紛々",
+   "author": "",
+   "text": "花の枝折りつるからに散紛ふ匂の飽ず思ほゆるかな",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0010",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "不見洛陽花",
+   "author": "",
+   "text": "神さびてふりぬる里に住人は都に匂ふ花をだに見ず",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0011",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "晩歸多是看花廻",
+   "author": "",
+   "text": "今は早歸來なまし道也し花を見しまに程ぞへにける",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0012",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "綠柳條弱不勝鶯",
+   "author": "",
+   "text": "木づたひて綠の糸のよわければ鶯とづる力だになし",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0013",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "尋花不問春深淺",
+   "author": "",
+   "text": "花をのみ尋こしまに春はまだ深き淺きも知れざりけり",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0014",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "夜風吹送每年春",
+   "author": "",
+   "text": "はかなくて空なる風の年をへて春吹送ることぞ怪しき",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0015",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "春暖花處々開",
+   "author": "",
+   "text": "暖けき春の山べの花のみぞ所もわかず咲みだれける",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0016",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "落盤閑花不見人",
+   "author": "",
+   "text": "跡たえて靜けき山に咲花の散果るまで見る人もなし",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0017",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "老眼花前暗",
+   "author": "",
+   "text": "年深く老ぬる人の悲しきは咲る花さへ劣るなりけり",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0018",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "花下忘歸因美景",
+   "author": "",
+   "text": "花を見て歸らむことを忘るゝは色こき花に因て也けり",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0019",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "歲時春猶少",
+   "author": "",
+   "text": "年月に增る時なしと思へばや春しも常に少かるらむ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0020",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "送春那得不慇懃",
+   "author": "",
+   "text": "飽でのみ過行春を爭でかは心をいれて惜まざるべき",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0021",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "春光只是有明朝",
+   "author": "",
+   "text": "兼てより我が惜みこし春は唯明けむ朝ぞ限なるべき",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0022",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "兩處春光同日盡",
+   "author": "",
+   "text": "春をのみ爰も彼處も惜めども皆同じ時盡ぬるがうき",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0023",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "春翁酒易悲",
+   "author": "",
+   "text": "春々に逢て老ぬる身なればや醉に涙の飽れざるらむ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0024",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "",
+   "author": "",
+   "text": "哀とも我身のみ社思ほゆれ儚き春を過ぐし來ぬれば",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0025",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "惆悵春歸不留得",
+   "author": "",
+   "text": "歎きつゝ過行春を惜めども天つ空から振捨てゝ行く",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0026",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "一歳唯殘半日春",
+   "author": "",
+   "text": "一年に又再びもこじ物を唯ひるなかぞ春はのこれる",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0027",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "夏　春條長定夏陰盛",
+   "author": "",
+   "text": "木芽はる榮えこしゝもあだなれば花の陰とぞ成增りける",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0028",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "鶯多過春語",
+   "author": "",
+   "text": "鶯は過にし春を惜みつゝ鳴く聲多きころにぞ有ける",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0029",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "蟬不待秋鳴",
+   "author": "",
+   "text": "空蟬の身とし成ぬる物ならば秋を待でぞ鳴ぬべらなる",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0030",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "鶯語漸々稀",
+   "author": "",
+   "text": "鶯は時ならねばや鳴聲の今は稀らに成りぬべらなる",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0031",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "餘花葉裡稀",
+   "author": "",
+   "text": "散紛ふ花は木葉に隱されて稀に匂へる色ぞともなき",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0032",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "春盡啼鳥廻",
+   "author": "",
+   "text": "限りとて春の過にし時よりぞ鳴鳥の音の痛く聞ゆる",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0033",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "蓮開水上紅",
+   "author": "",
+   "text": "秋ならではちす開くる水の上は紅深き色にぞ有ける",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0034",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "枝空花落稀",
+   "author": "",
+   "text": "吹風に枝も空しく成行けば落る花こそ稀に見えけれ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0035",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "鳥思殘花枝",
+   "author": "",
+   "text": "鳴鳥の聲深くのみ聞ゆるは殘れる花の枝をわぶるか",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0036",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "月照平沙夏夜霜",
+   "author": "",
+   "text": "月影になべて眞砂の照ぬれば夏の夜深き霜かとぞ見る",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0037",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "但能心靜卽身凉",
+   "author": "",
+   "text": "我が心静けき時は吹風の身に變らねど涼しかりけり",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0038",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "潤淵路甚清凉",
+   "author": "",
+   "text": "山高み谷をわけつゝ行水は吹來る風ぞ涼しかりける",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0039",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "秋　天漢迢々不可期",
+   "author": "",
+   "text": "天の川程の遙になり行けば逢見むことの定めなきかな",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0040",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "秋霜鬢似年空長",
+   "author": "",
+   "text": "秋のよの霜に譬て我が髪は年のはかなく老し積れば",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0041",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "秋來只識此身哀",
+   "author": "",
+   "text": "大方の秋くるからに我身こそ悲しき物と思しみぬれ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0042",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "霜草多枯蟲思忽",
+   "author": "",
+   "text": "置霜に草の枯行く時よりぞ鳴く蟲の音も高く聞ゆる",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0043",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "今宵織女渡天河、",
+   "author": "",
+   "text": "一年に唯今宵こそ七夕の天の川原を渡るといふなれ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0044",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "心情逢秋一似灰",
+   "author": "",
+   "text": "物思ふ心の秋になりぬれば凡て人こそ見え渡りけれ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0045",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "秋悲不到貴人心",
+   "author": "",
+   "text": "大方の秋を悲しと見ることもあだなる人は知ぞ有ける",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0046",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "樹葉霜紅日",
+   "author": "",
+   "text": "常よりも秋の木の葉に置く霜の紅深く見ゆる頃かな",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0047",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "蕭條秋思苦",
+   "author": "",
+   "text": "かすかなる時のみ見ゆる秋篠は物思ふことぞ苦かりける",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0048",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "悲秋々多老",
+   "author": "",
+   "text": "過て行秋の悲しく見えつるは老なむとの惜き也けり",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0049",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "紅樹蟬鳴",
+   "author": "",
+   "text": "紅葉つゝ色紅に見ゆる日は鳴く蟬さへやなくはなりぬる",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0050",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "",
+   "author": "",
+   "text": "秋のよを寒み鳴つる蟲の音は我宿にこそ數多聞ゆれ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0051",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "",
+   "author": "",
+   "text": "行雁の秋過ぎかたに獨しも友に後れて鳴き渡るらむ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0052",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "",
+   "author": "",
+   "text": "吹風の音高くさへ聞ゆれば置く露さへも寒くもある哉",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0053",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "",
+   "author": "",
+   "text": "木の葉皆唐紅に時雨るとて霜のさらにも置增るかな",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0054",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "",
+   "author": "",
+   "text": "秋のよを寒み鳴つゝ行雁の霜を凌ぎて行き歸るらむ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0055",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "",
+   "author": "",
+   "text": "東雲に秋置露の寒ければ唯ひとりしも蟲のなくなる",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0056",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "鳥栖紅葉樹",
+   "author": "",
+   "text": "秋すぎば散なむ物を鳴鳥のまづ紅葉の枝にしもなく",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0057",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "秋雁過盡無書到",
+   "author": "",
+   "text": "秋のよを且は鳴つゝ過れ共待言傳は見ゆるよもなし",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0058",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "寒雁飛",
+   "author": "",
+   "text": "行雁のとぶこと早く見えしより秋は限と思ひなりにき",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0059",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "寒雁聲靜客愁至",
+   "author": "",
+   "text": "鳴雁の聲だに絶えて聞えねば旅なる人を思まさりぬ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0060",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "",
+   "author": "",
+   "text": "鳴雁の聲高くのみ聞ゆるは秋すむ蟲の秋ぞ知るらし",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0061",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "冬　迎冬先有好風",
+   "author": "",
+   "text": "いつしかと冬を迎る朝から先よき風の吹ぞうれしき",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0062",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "中宵似有春風至",
+   "author": "",
+   "text": "さよ更て尙ねられねど春風の吹來るかとも思ほゆる哉",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0063",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "一年冬至夜偏長",
+   "author": "",
+   "text": "一年に春くるとは今ぞ知る臥起きすれば明し難きに",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0064",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "新愁多待夜長來",
+   "author": "",
+   "text": "新しき愁へは多く寒き夜の長きよりこそ始なりけれ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0065",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "心灰不改爐中火",
+   "author": "",
+   "text": "物思ふ心は灰と碎くれど熱き時には及ばざりけり",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0066",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "鬢雪多於砌下霜",
+   "author": "",
+   "text": "我髪の皆白雪となり行けば置ける霜とも驚かれけり",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0067",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "年々只見人空老",
+   "author": "",
+   "text": "年々と數へこしまに儚くて人は老ぬる物にぞ有ける",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0068",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "十分一盞暖於火",
+   "author": "",
+   "text": "飽迄に滿てる酒こそ寒き夜は人の身迄に暖まりけれ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0069",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "老眠早覺常殘夜",
+   "author": "",
+   "text": "老てぬる目は早覺て長なへよはに過ればねなのみぞ泣",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0070",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "霜未殺萋々草",
+   "author": "",
+   "text": "宵々にまだ置霜の寒ければ草葉をだにぞ枯さざりける",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0071",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "",
+   "author": "",
+   "text": "獨ゐて燃る螢に向へばやかく音もなき身とぞ成ぬる",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0072",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "長年老不惜光陰",
+   "author": "",
+   "text": "斯計り老ぬと思へば今更に光の過ることもおぼえず",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0073",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "風月　風翻白浪花千片",
+   "author": "",
+   "text": "沖べより吹來る風は白浪の花とのみこそ見え渡りけれ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0074",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "月照波心一顆珠",
+   "author": "",
+   "text": "照月は浪の心にひかされて一つかたにも見え渡る哉",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0075",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "柴扉日暮隨風掩",
+   "author": "",
+   "text": "侘てふる宿にもかりの暮行けば吹風のみぞ戶鎖也ける",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0076",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "不明不暗朧々月",
+   "author": "",
+   "text": "照もせず曇も果ぬ春の夜の朧月夜ぞめでたかりける",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0077",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "鶴飛山月曙",
+   "author": "",
+   "text": "鶴の峰飛び越えて鳴行けばみ山隱るゝ月かとぞ見る",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0078",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "消景難逢",
+   "author": "",
+   "text": "雲晴てよき月影も常ならず有らむ限は惜みこそせめ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0079",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "非暖非寒漫々風",
+   "author": "",
+   "text": "熱らず寒くも非ずよき程に吹來風は休ずも有らなむ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0080",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "殘月照山明",
+   "author": "",
+   "text": "二つとも見えぬを月の山毎に照渡りつゝ明らけき哉",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0081",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "風索閑人",
+   "author": "",
+   "text": "定なく吹來る風は搔分てなどかしげきに人に告らむ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0082",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "月宮有路無思人",
+   "author": "",
+   "text": "照月の都ばかりは有と云と尋て行かむ程ぞ知られぬ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0083",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "可憐春風老",
+   "author": "",
+   "text": "惜みてもとめま欲きを春風の吹過難く成ぬと思へば",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0084",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "遊覽　山雲初晴水色新",
+   "author": "",
+   "text": "雲もなく谷は山さへ晴行けば水の色こそ新た也けれ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0085",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "猶愛雲容多在山",
+   "author": "",
+   "text": "白雲の中を分つゝ夕暮のめでたきことは山にぞ在ける",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0086",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "借問春山何處高",
+   "author": "",
+   "text": "問知りて雲の梯とひ行かむ孰れの方か山はさかしき",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0087",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "水落靑山出白雲",
+   "author": "",
+   "text": "行水の靑き山より落來れば白雲かとぞ見え紛ひける",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0088",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "遠見人家花便入",
+   "author": "",
+   "text": "よそにても花を哀と見程に知ぬ山にぞ我は來にける",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0089",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "可憐悲靜地",
+   "author": "",
+   "text": "さしわけて深く哀と見えつるは晴て靜けき所也けり",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0090",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "井下水聞無秋日",
+   "author": "",
+   "text": "陰繁き水のあたりは年をへてすぎゝぬれ共見えずぞ有ける",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0091",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "欲偸風索遊春",
+   "author": "",
+   "text": "吹風の光をとめむと思へばぞ暫も春に遊ぶべらなる",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0092",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "長歳作獨遊人",
+   "author": "",
+   "text": "綾なくも年のを長く獨してあくがれ渡る身とや成なむ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0093",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "天高春山遠",
+   "author": "",
+   "text": "天つ空近く見えつゝはえつるは春行山の麓なりけり",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0094",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "野曠白雲深",
+   "author": "",
+   "text": "限とて野べの遙に見えつれば立白雲も深くぞ有ける",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0095",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "山花織錦無緣",
+   "author": "",
+   "text": "山ごとに花の錦を織れヽばぞ見ゆる所の易き空なし",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0096",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "",
+   "author": "",
+   "text": "谷水の琴の音絶ず聞ゆれば時の間をだに隔てずぞ見",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0097",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "雜部　淚流雙袖面成文",
+   "author": "",
+   "text": "泣く涙戀ふる袂にかゝりては紅深きあやとこそ見れ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0098",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "別無遠近皆難見",
+   "author": "",
+   "text": "別るとも云つる時は遙けきを近きを見ぬぞ戀しかりける",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0099",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "悠々一別已三年",
+   "author": "",
+   "text": "近からぬ時に一度別るれば問ぬ三年ぞ隔たりにける",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0100",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "別後相思夢魂遠",
+   "author": "",
+   "text": "別れにし君を思ひて尋ぬれば夢の魂はるけかりけり",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0101",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "朝結古鄕意",
+   "author": "",
+   "text": "朝ごとにむすぼゝれつゝすぐしつる",
+   "sachu": "下の句缺",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0101a",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "別後愛惜容花改",
+   "author": "",
+   "text": "別れにし君に見せずて徒に形の變る身こそつらけれ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0102",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "白雲一片隨君去",
+   "author": "",
+   "text": "白雲の別るゝ毎に立つれど君ともにこそ行際れぬれ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0103",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "後時相見是何時",
+   "author": "",
+   "text": "別ての後も君見むと思へ共是を孰れの時とかは見る",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0104",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "送故辭春過恨多",
+   "author": "",
+   "text": "人を送る共に春さへ過ぬれば是が恨はあまるなりけり",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0105",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "萬里經年別",
+   "author": "",
+   "text": "近からず遙けき程に年をへて獨ある人ぞ苦しかリける",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0106",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "不知何日又相逢",
+   "author": "",
+   "text": "別ての後は知ぬをいかならむ時にか又は逢むとす覽",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0107",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "沈吟難別情",
+   "author": "",
+   "text": "底ひなく物をぞ思ふ有てのみ別るゝことを思ふ我身は",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0108",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "述懷　自靜其心延壽命",
+   "author": "",
+   "text": "定なき心一つをなしつるも命を延るものにぞ有ける",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0109",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "心更老於身",
+   "author": "",
+   "text": "世中を思知りぬる心こそ身よりばすぎて老增りけれ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0110",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "",
+   "author": "",
+   "text": "心をし螢の浮木になしつれば流るゝ水に心まされり",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0111",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "何獨朝々暮々閑",
+   "author": "",
+   "text": "はかなくていつも我が身の獨して旦夕にしづ心なき",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0112",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "浮世短於夢",
+   "author": "",
+   "text": "寄べなく底に浮べる心こそ夢見るよりも儚かりけれ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0113",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "憂喜皆心灰",
+   "author": "",
+   "text": "悲しきも嬉しき事も多かるを心一つぞなたゞかりける",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0114",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "自遠浮雲無名者",
+   "author": "",
+   "text": "我身をば浮べる雲になせればぞ行方もなく儚なかりける",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0115",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "幻世去來夢",
+   "author": "",
+   "text": "幻の世とし知ぬる心にははかなき夢と思ふなりけり",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0116",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "浮世水上漚",
+   "author": "",
+   "text": "假初に暫し浮べる魂の水のあわともたとへられつゝ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0117",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "黑髪俄變春花",
+   "author": "",
+   "text": "黒髪の白く俄になりぬれば春の花とぞ見え渡りける",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0118",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "恩光春景去",
+   "author": "",
+   "text": "我君も春の光に等くば先なる身とも知りぬべらなり",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0119",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "夢中歡樂又緣愁",
+   "author": "",
+   "text": "夢にても嬉きことを見る時は爰に散來る身には優れり",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0120",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "詠懷",
+   "author": "",
+   "text": "霜分けて都尋ねに來る雁も春に逢ては飛び歸りけり",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0121",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "",
+   "author": "",
+   "text": "春ごとに逢ても逢ぬ我身哉花の雪のみ降り紛ひつゝ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0122",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "",
+   "author": "",
+   "text": "春のみや花は咲らむ谷寒みうづもる草は光をも見ず",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0123",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "",
+   "author": "",
+   "text": "白波の立歸りくる數よりも我身を歎くことはまされり",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0124",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "",
+   "author": "",
+   "text": "蘆鶴の獨おくれて鳴聲は雲の上まできこえつがなむ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0125",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "",
+   "author": "",
+   "text": "天雲や身を隱すらむ日の光我身照せど見る由もなき",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0126",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "",
+   "author": "",
+   "text": "年毎に春秋とのみ數へつゝ身は一時に逢ふ由もなし",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0127",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "",
+   "author": "",
+   "text": "思ふこと鳴鶯につけたれば色も變らぬ我ひとりてふ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0128",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "",
+   "author": "",
+   "text": "都迄なみたちくとも聞かなくに暫だになど身の沈む覽",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-chisato-0129",
+   "pid": "873676",
+   "pages": [
+    49
+   ],
+   "no": null,
+   "kotobagaki": "",
+   "author": "",
+   "text": "時鳥五月待ずぞ鳴にけるはかなく春を過ぐしきぬれば",
+   "sachu": "此本爲忠朝臣之筆分明也　亞槐藤判",
+   "poems": [],
+   "jo": ""
+  }
+ ],
+ "poems": [],
+ "catalog": {
+  "work_id": "zkt-chisato",
+  "work": "大江千里集（続国歌大観 底本）",
+  "yomi": "おおえのちさとしゅう",
+  "category": "私家集",
+  "era": "平安前期",
+  "author": "大江千里",
+  "blocks": 126,
+  "chars": 3029,
+  "poems": 126,
+  "yaku": 126,
+  "editions": 1,
+  "updated": "2026-12-11",
+  "updated_at": "2026-12-11T17:32:00+09:00"
+ }
+}
